@@ -91,7 +91,7 @@ The selection of the technologies to be used and the development and architectur
 
 **General Architecture**
 
-![](https://doc-0s-04-docs.googleusercontent.com/docs/securesc/m9g8o0ts8n7tp228t53gvvkd428asfup/2rok55vfuh667nb6gfbegn8bt18o0pq8/1531699200000/01358568445406951225/01358568445406951225/1izlVs2sp8Ab__y-xPFqnvlYzThMyKBPa?nonce=urove820muvpc&user=01358568445406951225&hash=lno79g987mgq3d7gp326d6b47p696e8a)
+![diagram](https://drive.google.com/uc?id=1izlVs2sp8Ab__y-xPFqnvlYzThMyKBPa)
 
 Hapi server is a framework that allows us to build applications and services on node.js in a simple way.
 Apollo allows us to develop on the supplier's REST API and extend the functionality to include new and better features. The important thing is to separate the data store not depending on the middle connectors. The idea is to support all kinds of future interfaces to control those devices, that nears to the natural language. GraphQL allow to develop queries and mutations that are powerfull than simple REST. GraphQL Subscriptions are a powerful feature that makes it easy to receive updates from a backend server in real time using a technology like WebSockets on the angular frontend. https://alligator.io/angular/graphql-subscriptions/. 
